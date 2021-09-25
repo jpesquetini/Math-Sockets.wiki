@@ -13,5 +13,4 @@ Andrés Uriza Lazo
 
 Segundo Semestre 2021
 
-Diagrama de arquitectura:
 
