@@ -1,9 +1,9 @@
-Documentación Primer proyecto del curso Algoritmos y Estructuras de Datos I
+***Documentación Primer proyecto del curso Algoritmos y Estructuras de Datos I***
 
-Profesor: 
+**Profesor: **
 Leonardo Araya Martinez
 
-Estudiantes:
+**Estudiantes:**
 
 Jose Pablo Esquetini Fallas
 
