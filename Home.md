@@ -1,6 +1,6 @@
 ***Documentación Primer proyecto del curso Algoritmos y Estructuras de Datos I***
 
-**Profesor: **
+**Profesor:**
 Leonardo Araya Martinez
 
 **Estudiantes:**
