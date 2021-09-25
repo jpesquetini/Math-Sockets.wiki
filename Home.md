@@ -11,14 +11,7 @@ Daniel Castro Elizondo
 
 Andrés Uriza Lazo
 
+Segundo Semestre 2021
+
 Diagrama de arquitectura:
 
-*****INSERTAR DIAGRAMA DE ARQUITECTURA*****
-
-Comparativa de las soluciones propuestas del trabajo:
-
-1)
-
-2)
-
-3)
