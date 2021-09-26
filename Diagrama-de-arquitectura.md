@@ -1,2 +1,1 @@
-*****INSERTAR DIAGRAMA DE ARQUITECTURA*****
-
+![](https://imgur.com/a/QUrOnO3)
