@@ -1,1 +1,1 @@
-[https://imgur.com/a/QUrOnO3]
+[[https://imgur.com/a/QUrOnO3]]
