@@ -1,1 +1,1 @@
-[[Math-Sockets/images/proyectodiagrama.png]]
+![](https://github.com/jpesquetini/Math-Sockets/blob/main/images/proyectodiagrama.png)
