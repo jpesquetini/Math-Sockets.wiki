@@ -6,8 +6,7 @@
 
 **Soluciones:**
 
-1) En el momento donde se colocan las casillas de manera aleatoria se eligió utilizar un GridLayout 
-debido a que es la manera
+1) 
 
 2)
 
