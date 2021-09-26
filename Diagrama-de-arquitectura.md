@@ -1,1 +1,1 @@
-[[/Math-Sockets/images/proyectodiagrama.png]]
+[[Math-Sockets/images/proyectodiagrama.png]]
