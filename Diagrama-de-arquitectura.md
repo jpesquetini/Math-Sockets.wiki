@@ -1,1 +1,1 @@
-[[https://imgur.com/a/QUrOnO3]]
+[[/Math-Sockets/images/proyectodiagrama.png]]
