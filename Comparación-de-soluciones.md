@@ -1,8 +1,6 @@
 ***Comparativa de soluciones:***
 
 **Problema:**
-    Establecer un orden aleatorio en las casillas y mantener la proporcionalidad pedida
-
     Parte de las especificaciones del proyecto, era generar un tablero de juego el cual consistia de 3 tipos distintos de casillas, asi como una casilla de inicio y una de final. Asi mismo las un 50% de las casillas debian ser de tipo reto, y el otro 50% debia ser repartido entre casillas de tipo tunel y casillas de tipo trampa, y la posicion de todas estas debia ser aleatoria en el mapa, para que asi cada vez que se iniciara una nueva partida, el mapa de juego cambiara. Por esto nos vimos con el problema de no solo tener que asignar cada tipo de casilla, sino que tambien se debia hacer de manera aleatoria, y este problema se puede solucionar de varias maneras distintas, las 3 que nosotros consideramos son las que se pueden ver a consinuacion.
 
 **Solucion 1:**
